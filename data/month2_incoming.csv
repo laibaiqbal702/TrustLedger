@@ -1,0 +1,66 @@
+date,donor_id,donor_name,amount,payment_method,campaign,reference_no
+2026-11-04,D120,Jaan Baasit,75051,JazzCash,Ramadan Ration Drive,DN-202611-0023
+2026-11-05,D120,Jaan Baasit,24724,Card,Education Sponsorship,DN-202611-0002
+2026-11-06,D114,Awlya Ayyubi,49406,Bank Transfer,Zakat Fund,DN-202611-0011
+2026-11-06,D131,Jalaal Rabah,6907,Card,Zakat Fund,DN-202611-0014
+2026-11-06,D114,Awlya Ayyubi,6373,Card,Ramadan Ration Drive,DN-202611-0024
+2026-11-06,D110,Yaman Luay,58219,Cheque,General Donation,DN-202611-0032
+2026-11-06,D105,Sabeeh Aazim,22376,Cash,Ramadan Ration Drive,DN-202611-0034
+2026-11-07,D107,Baqar Rabee,42990,Easypaisa,Zakat Fund,DN-202611-0042
+2026-11-09,D118,Sabah Tadeen,14597,Cash,Medical Relief,DN-202611-0004
+2026-11-09,D100,Etizaaz Rabbani,4346,Cash,General Donation,DN-202611-0006
+2026-11-09,D125,Rusul Zaakir,94861,Bank Transfer,General Donation,DN-202611-0014
+2026-11-09,D114,Awlya Ayyubi,1792,Easypaisa,Zakat Fund,DN-202611-0063
+2026-11-10,D106,Aadil Sair,43120,JazzCash,General Donation,DN-202611-0015
+2026-11-10,D129,Tadeen Saalim,1275,Bank Transfer,Medical Relief,DN-202611-0016
+2026-11-10,D133,Idris Umair,10415,Easypaisa,Medical Relief,DN-202611-0021
+2026-11-10,D104,Taanish Daniel,31510,Easypaisa,Education Sponsorship,DN-202611-0022
+2026-11-10,D102,Ubayd Yafir,38361,JazzCash,Zakat Fund,DN-202611-0039
+2026-11-10,D117,Yazeed Rabah,4752,Bank Transfer,Education Sponsorship,DN-202611-0052
+2026-11-11,D114,Awlya Ayyubi,10599,Cash,Medical Relief,DN-202611-0030
+2026-11-11,D113,Uhban Quadir,9475,Easypaisa,Ramadan Ration Drive,DN-202611-0041
+2026-11-11,D131,Jalaal Rabah,2789,Easypaisa,Education Sponsorship,DN-202611-0055
+2026-11-11,D122,Kashan Ghannam,29922,Easypaisa,Education Sponsorship,DN-202611-0062
+2026-11-11,D113,Uhban Quadir,35569,Card,General Donation,DN-202611-0065
+2026-11-12,D111,Baha Taheem,19615,Cash,General Donation,DN-202611-0005
+2026-11-13,D104,Taanish Daniel,7434,Cheque,Medical Relief,DN-202611-0025
+2026-11-13,D103,Majd Raashid,3518,JazzCash,Medical Relief,DN-202611-0035
+2026-11-14,D130,Tahoor Rabar,1029,Easypaisa,Medical Relief,DN-202611-0028
+2026-11-14,D103,Majd Raashid,125836,JazzCash,Zakat Fund,DN-202611-0038
+2026-11-14,D134,Dameer Zayyir,7936,Bank Transfer,General Donation,DN-202611-0047
+2026-11-14,D119,Zackariya Ihsaan,24792,Cash,General Donation,DN-202611-0060
+2026-11-16,D120,Jaan Baasit,5114,Easypaisa,Medical Relief,DN-202611-0036
+2026-11-16,D105,Sabeeh Aazim,4149,Card,Ramadan Ration Drive,DN-202611-0059
+2026-11-17,D132,Sabiq Kashif,4462,Easypaisa,Medical Relief,DN-202611-0003
+2026-11-17,D126,Ubadah Ubadah,1351,Cash,General Donation,DN-202611-0026
+2026-11-17,D121,Ghasaan Liyaqat,1063,Cash,Zakat Fund,DN-202611-0048
+2026-11-18,D120,Jaan Baasit,9473,Card,Ramadan Ration Drive,DN-202611-0007
+2026-11-18,D120,Jaan Baasit,98874,Cheque,General Donation,DN-202611-0018
+2026-11-18,D134,Dameer Zayyir,42340,Cash,General Donation,DN-202611-0051
+2026-11-18,D128,Tahoor Bashaar,3252,Cheque,General Donation,DN-202611-0053
+2026-11-19,D116,Idrees Zahaar,56665,Bank Transfer,General Donation,DN-202611-0037
+2026-11-19,D109,Raheel Ayaan,3169,Card,Zakat Fund,DN-202611-0040
+2026-11-19,D124,Aamir Maheen,5087,Easypaisa,Ramadan Ration Drive,DN-202611-0054
+2026-11-19,D115,Karam Mahbub,32520,Cheque,Ramadan Ration Drive,DN-202611-0057
+2026-11-19,D130,Tahoor Rabar,22719,Cash,Zakat Fund,DN-202611-0058
+2026-11-20,D127,Ubadah Talha,2344,Card,Education Sponsorship,DN-202611-0050
+2026-11-20,D117,Yazeed Rabah,14695,JazzCash,Zakat Fund,DN-202611-0056
+2026-11-21,D127,Ubadah Talha,55488,Cash,Ramadan Ration Drive,DN-202611-0019
+2026-11-23,D126,Ubadah Ubadah,72592,JazzCash,Medical Relief,DN-202611-0013
+2026-11-23,D101,Wahb Ilan,80270,Cheque,Zakat Fund,DN-202611-0033
+2026-11-23,D101,Wahb Ilan,89261,Card,Medical Relief,DN-202611-0043
+2026-11-23,D107,Baqar Rabee,46998,Bank Transfer,Education Sponsorship,DN-202611-0046
+2026-11-24,D115,Karam Mahbub,116484,Bank Transfer,Medical Relief,DN-202611-0012
+2026-11-25,D118,Sabah Tadeen,12091,Cheque,Education Sponsorship,DN-202611-0009
+2026-11-25,D127,Ubadah Talha,104149,Cash,Ramadan Ration Drive,DN-202611-0049
+2026-11-26,D127,Ubadah Talha,1403,Easypaisa,General Donation,DN-202611-0001
+2026-11-26,D108,Jaabir Sadaqat,48192,Cheque,General Donation,DN-202611-0017
+2026-11-26,D101,Wahb Ilan,6555,Card,Medical Relief,DN-202611-0031
+2026-11-27,D134,Dameer Zayyir,99276,JazzCash,Ramadan Ration Drive,DN-202611-0064
+2026-11-28,D132,Sabiq Kashif,9856,JazzCash,Zakat Fund,DN-202611-0008
+2026-11-28,D126,Ubadah Ubadah,13498,Cheque,General Donation,DN-202611-0029
+2026-11-28,D133,Idris Umair,5271,Cheque,Education Sponsorship,DN-202611-0061
+2026-11-30,D105,Sabeeh Aazim,52323,JazzCash,Education Sponsorship,DN-202611-0010
+2026-11-30,D130,Tahoor Rabar,8813,JazzCash,Education Sponsorship,DN-202611-0020
+2026-11-30,D101,Wahb Ilan,62971,Cheque,Medical Relief,DN-202611-0027
+2026-11-30,D115,Karam Mahbub,1637,Easypaisa,General Donation,DN-202611-0045

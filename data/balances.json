@@ -1,0 +1,14 @@
+{
+  "month1": {
+    "label": "October 2026",
+    "opening_balance": 1250000,
+    "reported_closing_balance": 2095750,
+    "previous_month_closing": 1250000
+  },
+  "month2": {
+    "label": "November 2026",
+    "opening_balance": 2095750,
+    "reported_closing_balance": 2129608,
+    "previous_month_closing": 2095750
+  }
+}

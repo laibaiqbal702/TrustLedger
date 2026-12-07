@@ -1,0 +1,79 @@
+date,payee_id,payee_name,amount,category,purpose,receipt_no,approved_by
+2026-11-02,P002,Madina Grain Suppliers,28670,Food Distribution,Flour and rice for monthly ration drive,RC-202611-0007,Usman Qureshi
+2026-11-02,P013,Pak Office Supplies,8368,Admin,Mobile top-up for staff,RC-202611-0045,Usman Qureshi
+2026-11-02,P015,Crescent Logistics,9800,Transport,Ration delivery transport,RC-202611-0054,Usman Qureshi
+2026-11-03,P012,Office Admin Petty Cash,2641,Admin,Mobile top-up for staff,RC-202611-0041,Usman Qureshi
+2026-11-04,P004,Rahmat Clinic & Lab,43110,Medical Aid,Insulin for diabetic patients,RC-202611-0012,Sana Malik
+2026-11-04,P009,Rasheed Goods Transport,4129,Transport,Ration delivery transport,RC-202611-0024,Sana Malik
+2026-11-04,P015,Crescent Logistics,9500,Transport,Ration delivery transport,RC-202611-0055,Usman Qureshi
+2026-11-04,P004,Rahmat Clinic & Lab,43110,Medical Aid,Insulin for diabetic patients,RC-202611-0012,Sana Malik
+2026-11-05,P003,Shifa Medical Store,6282,Medical Aid,Medicines for free clinic,RC-202611-0007,Farah Javed
+2026-11-05,P004,Rahmat Clinic & Lab,14901,Medical Aid,Medicines for free clinic,RC-202611-0013,Sana Malik
+2026-11-05,P005,Iqra Books & Stationers,7612,Education,Books and uniforms,RC-202611-0016,Farah Javed
+2026-11-05,P008,City Water & Gas Billing,6529,Utilities,Electricity bill - community centre,RC-202611-0022,Farah Javed
+2026-11-05,P011,Field Staff Payroll,30402,Salaries,Monthly salary - field worker,RC-202611-0033,Sana Malik
+2026-11-05,P013,Pak Office Supplies,64300,Admin,Staff lunch and event,RC-202611-0069,Usman Qureshi
+2026-11-06,P003,Shifa Medical Store,11743,Medical Aid,Dialysis support,RC-202611-0008,Usman Qureshi
+2026-11-06,P011,Field Staff Payroll,24065,Salaries,Monthly salary - field worker,RC-202611-0034,Usman Qureshi
+2026-11-06,P015,Crescent Logistics,8900,Transport,Ration delivery transport,RC-202611-0056,Usman Qureshi
+2026-11-07,P002,Madina Grain Suppliers,30982,Food Distribution,Ration bags for 40 families,RC-202611-0005,Sana Malik
+2026-11-07,P009,Rasheed Goods Transport,2535,Transport,Ration delivery transport,RC-202611-0025,Usman Qureshi
+2026-11-08,P015,Crescent Logistics,9700,Transport,Ration delivery transport,RC-202611-0057,Usman Qureshi
+2026-11-08,P004,Rahmat Clinic & Lab,23450,Medical Aid,Lab tests for patients,RC-202611-0073,Usman Qureshi
+2026-11-10,P005,Iqra Books & Stationers,9763,Education,Stationery kits,RC-202611-0017,Farah Javed
+2026-11-10,P009,Rasheed Goods Transport,2702,Transport,Patient pick and drop,RC-202611-0026,Farah Javed
+2026-11-10,P010,Safar Rent-a-Car,3388,Transport,Ration delivery transport,RC-202611-0029,Farah Javed
+2026-11-10,P011,Field Staff Payroll,29145,Salaries,Monthly salary - clinic assistant,RC-202611-0035,Usman Qureshi
+2026-11-10,P015,Crescent Logistics,8700,Transport,Ration delivery transport,RC-202611-0058,Usman Qureshi
+2026-11-10,P002,Madina Grain Suppliers,36780,Education,Books and uniforms,RC-202611-0072,Usman Qureshi
+2026-11-11,P011,Field Staff Payroll,22035,Salaries,Monthly salary - field worker,RC-202611-0036,Usman Qureshi
+2026-11-12,P002,Madina Grain Suppliers,34923,Food Distribution,Iftar packs,RC-202611-0006,Farah Javed
+2026-11-12,P007,Bright Power Services,16497,Utilities,Electricity bill - community centre,RC-202611-0021,Farah Javed
+2026-11-12,P010,Safar Rent-a-Car,4218,Transport,Ration delivery transport,RC-202611-0030,Usman Qureshi
+2026-11-12,P007,Bright Power Services,385000,Utilities,Electricity bill - community centre,RC-202611-0053,Usman Qureshi
+2026-11-12,P015,Crescent Logistics,7900,Transport,Ration delivery transport,RC-202611-0059,Usman Qureshi
+2026-11-13,P012,Office Admin Petty Cash,3526,Admin,Office tea and refreshments,RC-202611-0042,Sana Malik
+2026-11-14,P015,Crescent Logistics,9900,Transport,Ration delivery transport,RC-202611-0060,Usman Qureshi
+2026-11-14,P005,Iqra Books & Stationers,0,Education,Stationery kits,RC-202611-0076,Sana Malik
+2026-11-16,P004,Rahmat Clinic & Lab,34014,Medical Aid,Lab tests for patients,RC-202611-0014,Farah Javed
+2026-11-16,P006,Al-Huda School Fees Account,80460,Education,Books and uniforms,RC-202611-0019,Usman Qureshi
+2026-11-16,P015,Crescent Logistics,8800,Transport,Ration delivery transport,RC-202611-0061,Usman Qureshi
+2026-11-17,P011,Field Staff Payroll,23744,Salaries,Monthly salary - clinic assistant,RC-202611-0037,Farah Javed
+2026-11-17,P012,Office Admin Petty Cash,4670,Admin,Office tea and refreshments,RC-202611-0043,Farah Javed
+2026-11-17,P001,Al-Noor Traders,49000,Food Distribution,Bulk ration purchase,RC-202611-0048,Usman Qureshi
+2026-11-17,P001,Al-Noor Traders,48500,Food Distribution,Bulk ration purchase,RC-202611-0049,Usman Qureshi
+2026-11-18,P006,Al-Huda School Fees Account,82466,Education,Stationery kits,RC-202611-0020,Usman Qureshi
+2026-11-18,P010,Safar Rent-a-Car,2697,Transport,Vehicle hire for field visit,RC-202611-0031,Farah Javed
+2026-11-18,P001,Al-Noor Traders,49500,Food Distribution,Bulk ration purchase,RC-202611-0050,Usman Qureshi
+2026-11-18,P015,Crescent Logistics,9600,Transport,Ration delivery transport,RC-202611-0062,Usman Qureshi
+2026-11-19,P003,Shifa Medical Store,10809,Medical Aid,Insulin for diabetic patients,RC-202611-0009,Usman Qureshi
+2026-11-19,P004,Rahmat Clinic & Lab,10317,Medical Aid,Dialysis support,RC-202611-0015,Sana Malik
+2026-11-19,P001,Al-Noor Traders,49000,Food Distribution,Bulk ration purchase,RC-202611-0051,Usman Qureshi
+2026-11-19,P001,Al-Noor Traders,49000,Food Distribution,Bulk ration purchase,RC-202611-0052,Usman Qureshi
+2026-11-20,P001,Al-Noor Traders,43412,Food Distribution,Iftar packs,RC-202611-0001,Sana Malik
+2026-11-20,P015,Crescent Logistics,7800,Transport,Ration delivery transport,RC-202611-0063,Usman Qureshi
+2026-11-21,P005,Iqra Books & Stationers,12065,Education,School fees for sponsored students,RC-202611-0018,Farah Javed
+2026-11-21,P009,Rasheed Goods Transport,2975,Transport,Vehicle hire for field visit,RC-202611-0027,Usman Qureshi
+2026-11-21,P011,Field Staff Payroll,23633,Salaries,Monthly salary - clinic assistant,RC-202611-0038,Usman Qureshi
+2026-11-21,P013,Pak Office Supplies,27450,Admin,Office furniture,,Usman Qureshi
+2026-11-22,P015,Crescent Logistics,9400,Transport,Ration delivery transport,RC-202611-0064,Usman Qureshi
+2026-11-22,P004,Rahmat Clinic & Lab,31870,Medical Aid,Lab tests for patients,RC-202611-0074,Usman Qureshi
+2026-11-24,P001,Al-Noor Traders,34605,Food Distribution,Flour and rice for monthly ration drive,RC-202611-0002,Usman Qureshi
+2026-11-24,P011,Field Staff Payroll,19281,Salaries,Monthly salary - clinic assistant,RC-202611-0039,Usman Qureshi
+2026-11-24,P015,Crescent Logistics,8600,Transport,Ration delivery transport,RC-202611-0065,Usman Qureshi
+2026-11-24,P012,Office Admin Petty Cash,18200,Admin,,RC-202611-0068,
+2026-11-25,P003,Shifa Medical Store,9852,Medical Aid,Dialysis support,RC-202611-0010,Sana Malik
+2026-11-25,P011,Field Staff Payroll,29366,Salaries,Monthly salary - field worker,RC-202611-0040,Farah Javed
+2026-11-26,P009,Rasheed Goods Transport,5628,Transport,Patient pick and drop,RC-202611-0028,Sana Malik
+2026-11-26,P015,Crescent Logistics,9300,Transport,Ration delivery transport,RC-202611-0066,Usman Qureshi
+2026-11-26,P013,Pak Office Supplies,58750,Admin,Office renovation,RC-202611-0070,Usman Qureshi
+2026-11-27,P010,Safar Rent-a-Car,3410,Transport,Vehicle hire for field visit,RC-202611-0032,Sana Malik
+2026-11-27,P013,Pak Office Supplies,41200,Admin,Laptop for office,RC-202611-0071,Usman Qureshi
+2026-11-28,P008,City Water & Gas Billing,9702,Utilities,Electricity bill - community centre,RC-202611-0023,Usman Qureshi
+2026-11-28,P012,Office Admin Petty Cash,4575,Admin,Mobile top-up for staff,RC-202611-0044,Farah Javed
+2026-11-28,P015,Crescent Logistics,7700,Transport,Ration delivery transport,RC-202611-0067,Usman Qureshi
+2026-11-30,P001,Al-Noor Traders,40583,Food Distribution,Flour and rice for monthly ration drive,RC-202611-0003,Usman Qureshi
+2026-11-30,P003,Shifa Medical Store,12034,Medical Aid,Medicines for free clinic,RC-202611-0011,Usman Qureshi
+2026-11-30,P013,Pak Office Supplies,5712,Admin,Mobile top-up for staff,RC-202611-0046,Sana Malik
+2026-11-30,P014,Gulberg Properties (Office Rent),95000,Rent,Office rent,RC-202611-0047,Usman Qureshi
+2026-11-31,P009,Rasheed Goods Transport,5250,Transport,Ration delivery transport,RC-202611-0075,Farah Javed

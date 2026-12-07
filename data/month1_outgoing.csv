@@ -1,0 +1,48 @@
+date,payee_id,payee_name,amount,category,purpose,receipt_no,approved_by
+2026-10-01,P009,Rasheed Goods Transport,4198,Transport,Patient pick and drop,RC-202610-0024,Usman Qureshi
+2026-10-02,P005,Iqra Books & Stationers,5857,Education,Books and uniforms,RC-202610-0016,Farah Javed
+2026-10-02,P006,Al-Huda School Fees Account,84599,Education,Books and uniforms,RC-202610-0019,Sana Malik
+2026-10-02,P010,Safar Rent-a-Car,3774,Transport,Patient pick and drop,RC-202610-0029,Usman Qureshi
+2026-10-03,P011,Field Staff Payroll,22875,Salaries,Monthly salary - clinic assistant,RC-202610-0033,Farah Javed
+2026-10-05,P002,Madina Grain Suppliers,38916,Food Distribution,Flour and rice for monthly ration drive,RC-202610-0004,Usman Qureshi
+2026-10-05,P008,City Water & Gas Billing,6114,Utilities,Water and gas bill,RC-202610-0022,Farah Javed
+2026-10-05,P012,Office Admin Petty Cash,5467,Admin,Mobile top-up for staff,RC-202610-0041,Sana Malik
+2026-10-06,P005,Iqra Books & Stationers,10822,Education,Stationery kits,RC-202610-0017,Sana Malik
+2026-10-07,P004,Rahmat Clinic & Lab,31220,Medical Aid,Insulin for diabetic patients,RC-202610-0012,Farah Javed
+2026-10-07,P009,Rasheed Goods Transport,3711,Transport,Vehicle hire for field visit,RC-202610-0025,Farah Javed
+2026-10-08,P003,Shifa Medical Store,15020,Medical Aid,Insulin for diabetic patients,RC-202610-0007,Usman Qureshi
+2026-10-08,P010,Safar Rent-a-Car,3802,Transport,Patient pick and drop,RC-202610-0030,Sana Malik
+2026-10-09,P010,Safar Rent-a-Car,7537,Transport,Ration delivery transport,RC-202610-0031,Sana Malik
+2026-10-10,P002,Madina Grain Suppliers,14145,Food Distribution,Iftar packs,RC-202610-0005,Farah Javed
+2026-10-10,P003,Shifa Medical Store,11765,Medical Aid,Medicines for free clinic,RC-202610-0008,Sana Malik
+2026-10-10,P004,Rahmat Clinic & Lab,22664,Medical Aid,Insulin for diabetic patients,RC-202610-0013,Farah Javed
+2026-10-10,P011,Field Staff Payroll,21214,Salaries,Monthly salary - clinic assistant,RC-202610-0034,Sana Malik
+2026-10-12,P006,Al-Huda School Fees Account,64034,Education,Books and uniforms,RC-202610-0020,Sana Malik
+2026-10-13,P003,Shifa Medical Store,13871,Medical Aid,Insulin for diabetic patients,RC-202610-0009,Usman Qureshi
+2026-10-13,P011,Field Staff Payroll,30329,Salaries,Monthly salary - field worker,RC-202610-0035,Usman Qureshi
+2026-10-14,P008,City Water & Gas Billing,10823,Utilities,Electricity bill - community centre,RC-202610-0023,Sana Malik
+2026-10-14,P011,Field Staff Payroll,34479,Salaries,Monthly salary - field worker,RC-202610-0036,Farah Javed
+2026-10-15,P011,Field Staff Payroll,25270,Salaries,Monthly salary - clinic assistant,RC-202610-0037,Sana Malik
+2026-10-15,P012,Office Admin Petty Cash,4848,Admin,Printer toner and paper,RC-202610-0042,Sana Malik
+2026-10-16,P009,Rasheed Goods Transport,3841,Transport,Ration delivery transport,RC-202610-0026,Usman Qureshi
+2026-10-19,P010,Safar Rent-a-Car,2720,Transport,Vehicle hire for field visit,RC-202610-0032,Sana Malik
+2026-10-20,P001,Al-Noor Traders,35601,Food Distribution,Ration bags for 40 families,RC-202610-0001,Farah Javed
+2026-10-20,P011,Field Staff Payroll,21074,Salaries,Monthly salary - field worker,RC-202610-0038,Farah Javed
+2026-10-20,P012,Office Admin Petty Cash,2348,Admin,Mobile top-up for staff,RC-202610-0043,Usman Qureshi
+2026-10-21,P005,Iqra Books & Stationers,5572,Education,Books and uniforms,RC-202610-0018,Sana Malik
+2026-10-21,P013,Pak Office Supplies,6360,Admin,Mobile top-up for staff,RC-202610-0045,Farah Javed
+2026-10-23,P012,Office Admin Petty Cash,4023,Admin,Office tea and refreshments,RC-202610-0044,Farah Javed
+2026-10-24,P001,Al-Noor Traders,22237,Food Distribution,Iftar packs,RC-202610-0002,Farah Javed
+2026-10-24,P003,Shifa Medical Store,8757,Medical Aid,Medicines for free clinic,RC-202610-0010,Sana Malik
+2026-10-24,P004,Rahmat Clinic & Lab,36536,Medical Aid,Medicines for free clinic,RC-202610-0014,Sana Malik
+2026-10-24,P011,Field Staff Payroll,21157,Salaries,Monthly salary - clinic assistant,RC-202610-0039,Usman Qureshi
+2026-10-26,P003,Shifa Medical Store,22708,Medical Aid,Dialysis support,RC-202610-0011,Sana Malik
+2026-10-26,P007,Bright Power Services,17187,Utilities,Electricity bill - community centre,RC-202610-0021,Farah Javed
+2026-10-26,P014,Gulberg Properties (Office Rent),95000,Rent,Office rent,RC-202610-0047,Usman Qureshi
+2026-10-28,P002,Madina Grain Suppliers,17751,Food Distribution,Flour and rice for monthly ration drive,RC-202610-0006,Farah Javed
+2026-10-28,P004,Rahmat Clinic & Lab,27151,Medical Aid,Medicines for free clinic,RC-202610-0015,Farah Javed
+2026-10-28,P009,Rasheed Goods Transport,5718,Transport,Ration delivery transport,RC-202610-0027,Farah Javed
+2026-10-29,P011,Field Staff Payroll,30592,Salaries,Monthly salary - clinic assistant,RC-202610-0040,Usman Qureshi
+2026-10-30,P001,Al-Noor Traders,41612,Food Distribution,Ration bags for 40 families,RC-202610-0003,Sana Malik
+2026-10-30,P009,Rasheed Goods Transport,5304,Transport,Ration delivery transport,RC-202610-0028,Usman Qureshi
+2026-10-30,P013,Pak Office Supplies,6693,Admin,Mobile top-up for staff,RC-202610-0046,Farah Javed

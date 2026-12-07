@@ -1,0 +1,71 @@
+date,donor_id,donor_name,amount,payment_method,campaign,reference_no
+2026-10-01,D114,Wahban Ghasaan,1363,Cheque,General Donation,DN-202610-0041
+2026-10-01,D114,Wahban Ghasaan,17208,Bank Transfer,Zakat Fund,DN-202610-0042
+2026-10-02,D105,Tahawwur Jamaal,17379,Bank Transfer,Zakat Fund,DN-202610-0003
+2026-10-02,D112,Durab Umar,30172,Card,Ramadan Ration Drive,DN-202610-0012
+2026-10-02,D114,Wahban Ghasaan,1385,Easypaisa,Zakat Fund,DN-202610-0043
+2026-10-02,D115,Tahmaseb Umaarah,16433,Cheque,Zakat Fund,DN-202610-0062
+2026-10-05,D106,Ghazzal Kachela,1566,Easypaisa,Education Sponsorship,DN-202610-0008
+2026-10-05,D105,Tahawwur Jamaal,38649,JazzCash,Ramadan Ration Drive,DN-202610-0025
+2026-10-06,D127,Taimur Man,5182,JazzCash,Education Sponsorship,DN-202610-0007
+2026-10-06,D125,Birousk Man,5757,Cheque,Medical Relief,DN-202610-0024
+2026-10-07,D107,Huzaifa Ilan,4134,Cash,Zakat Fund,DN-202610-0029
+2026-10-07,D125,Birousk Man,78547,Cash,Zakat Fund,DN-202610-0054
+2026-10-07,D132,Ubaadah Aamirah,1473,Bank Transfer,General Donation,DN-202610-0060
+2026-10-08,D109,Ghayoor Faizan,2505,Bank Transfer,General Donation,DN-202610-0057
+2026-10-09,D118,Qasid Nail,117210,Bank Transfer,Medical Relief,DN-202610-0013
+2026-10-09,D110,Zahri Raatib,13234,JazzCash,Medical Relief,DN-202610-0016
+2026-10-09,D109,Ghayoor Faizan,3600,Card,General Donation,DN-202610-0022
+2026-10-09,D111,Maazin Sadeed,3845,Bank Transfer,Medical Relief,DN-202610-0051
+2026-10-09,D104,Ghazawan Aabid,26179,Cash,Zakat Fund,DN-202610-0061
+2026-10-10,D107,Huzaifa Ilan,1129,JazzCash,Ramadan Ration Drive,DN-202610-0001
+2026-10-10,D114,Wahban Ghasaan,8777,Bank Transfer,Ramadan Ration Drive,DN-202610-0006
+2026-10-10,D134,Sad Zuwayhir,2803,JazzCash,Education Sponsorship,DN-202610-0068
+2026-10-12,D106,Ghazzal Kachela,67311,Card,General Donation,DN-202610-0031
+2026-10-13,D103,Birousk Mahbeer,7007,Bank Transfer,Ramadan Ration Drive,DN-202610-0049
+2026-10-13,D134,Sad Zuwayhir,1343,Bank Transfer,Zakat Fund,DN-202610-0058
+2026-10-14,D101,Ghufran Dabir,1718,Easypaisa,Ramadan Ration Drive,DN-202610-0034
+2026-10-14,D104,Ghazawan Aabid,70221,Easypaisa,Ramadan Ration Drive,DN-202610-0069
+2026-10-15,D107,Huzaifa Ilan,110546,Bank Transfer,General Donation,DN-202610-0010
+2026-10-15,D102,Sadaqat Zarar,49045,Easypaisa,Zakat Fund,DN-202610-0019
+2026-10-15,D113,Mahmoud Yaman,23791,Card,Medical Relief,DN-202610-0021
+2026-10-15,D127,Taimur Man,17884,Cash,General Donation,DN-202610-0026
+2026-10-15,D112,Durab Umar,31419,Card,Education Sponsorship,DN-202610-0039
+2026-10-16,D133,Madiyan Talha,67937,JazzCash,General Donation,DN-202610-0038
+2026-10-16,D106,Ghazzal Kachela,1598,Easypaisa,Medical Relief,DN-202610-0047
+2026-10-17,D128,Zaahir Qais,77480,Bank Transfer,Ramadan Ration Drive,DN-202610-0040
+2026-10-17,D112,Durab Umar,2509,JazzCash,Medical Relief,DN-202610-0050
+2026-10-19,D115,Tahmaseb Umaarah,2235,Cash,Ramadan Ration Drive,DN-202610-0053
+2026-10-20,D130,Jaan Dabir,11376,JazzCash,Zakat Fund,DN-202610-0059
+2026-10-21,D129,Yaqub Yar,12916,Bank Transfer,Zakat Fund,DN-202610-0027
+2026-10-21,D108,Luay Ghanee,24293,JazzCash,Education Sponsorship,DN-202610-0037
+2026-10-21,D106,Ghazzal Kachela,1277,Bank Transfer,Zakat Fund,DN-202610-0052
+2026-10-22,D113,Mahmoud Yaman,82715,Card,Education Sponsorship,DN-202610-0020
+2026-10-22,D134,Sad Zuwayhir,3563,Cash,General Donation,DN-202610-0023
+2026-10-22,D103,Birousk Mahbeer,3205,Bank Transfer,Zakat Fund,DN-202610-0035
+2026-10-22,D134,Sad Zuwayhir,1896,Cheque,Medical Relief,DN-202610-0045
+2026-10-22,D126,Jabr Baaree,24015,Cheque,Education Sponsorship,DN-202610-0063
+2026-10-22,D129,Yaqub Yar,20157,Bank Transfer,Zakat Fund,DN-202610-0067
+2026-10-23,D113,Mahmoud Yaman,3080,Bank Transfer,General Donation,DN-202610-0004
+2026-10-23,D118,Qasid Nail,55176,Easypaisa,General Donation,DN-202610-0011
+2026-10-23,D133,Madiyan Talha,84886,Easypaisa,Medical Relief,DN-202610-0033
+2026-10-24,D124,Labeeb Daamin,3689,Card,General Donation,DN-202610-0017
+2026-10-26,D108,Luay Ghanee,35204,Card,General Donation,DN-202610-0002
+2026-10-26,D123,Jafar Saariyah,5573,Easypaisa,Zakat Fund,DN-202610-0015
+2026-10-26,D132,Ubaadah Aamirah,3161,Cash,Ramadan Ration Drive,DN-202610-0044
+2026-10-26,D116,Kaamil Yaman,6779,Card,Education Sponsorship,DN-202610-0065
+2026-10-27,D112,Durab Umar,31889,Cheque,Medical Relief,DN-202610-0005
+2026-10-27,D116,Kaamil Yaman,2685,Easypaisa,Ramadan Ration Drive,DN-202610-0064
+2026-10-27,D128,Zaahir Qais,56346,Easypaisa,General Donation,DN-202610-0070
+2026-10-28,D116,Kaamil Yaman,49542,Cash,General Donation,DN-202610-0009
+2026-10-28,D126,Jabr Baaree,9566,Bank Transfer,Zakat Fund,DN-202610-0048
+2026-10-28,D127,Taimur Man,29030,Cheque,Medical Relief,DN-202610-0056
+2026-10-29,D134,Sad Zuwayhir,37744,Card,Education Sponsorship,DN-202610-0028
+2026-10-29,D116,Kaamil Yaman,109892,JazzCash,General Donation,DN-202610-0030
+2026-10-29,D112,Durab Umar,2094,JazzCash,General Donation,DN-202610-0032
+2026-10-29,D131,Tahawwur Qahtan,51719,Cheque,Ramadan Ration Drive,DN-202610-0036
+2026-10-29,D129,Yaqub Yar,4613,Bank Transfer,Zakat Fund,DN-202610-0066
+2026-10-30,D115,Tahmaseb Umaarah,44433,Cash,Ramadan Ration Drive,DN-202610-0046
+2026-10-30,D124,Labeeb Daamin,3605,Cash,Education Sponsorship,DN-202610-0055
+2026-10-31,D117,Zewad Raatib,8957,Easypaisa,Ramadan Ration Drive,DN-202610-0014
+2026-10-31,D114,Wahban Ghasaan,27396,Bank Transfer,Ramadan Ration Drive,DN-202610-0018

@@ -1,0 +1,11 @@
+# Only packages that TrustLedger actually imports.
+# Tested on Python 3.13 with a fresh virtual environment (December 2026).
+streamlit>=1.49      # UI. Older versions crash on width="stretch".
+pandas>=2.2          # data loading and cleaning
+numpy>=1.26          # numeric work in the audit engine
+scikit-learn>=1.4    # Isolation Forest, KMeans, StandardScaler (audit/anomaly.py), required
+scipy>=1.11          # chi-square test for Benford's Law (audit/benford.py)
+plotly>=5.20         # dashboard charts
+fpdf2>=2.7.9         # PDF audit report
+Faker>=25.0          # only for data/generate_data.py (fake demo names)
+anthropic>=0.70      # optional AI explanations; the app works without an API key
